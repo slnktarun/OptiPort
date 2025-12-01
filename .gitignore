@@ -1,0 +1,15 @@
+# Node / React
+node_modules/
+build/
+.env
+
+# Python / Flask
+venv/
+__pycache__/
+*.pyc
+instance/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
